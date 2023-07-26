@@ -84,6 +84,6 @@ So now lets apply everything we've learned so far.
 
 I imagine there's a limit to how big of a tuning jump one can make without the average listener noticing. This will have to be determined, as well as the length of time after which the size of the jump becomes irrelevant; after probably 30 seconds or so, who would remember that C used to be 20 cents flatter? It should also be considered whether two notes of the same intended pitch played in rapid succession should be treated by the tuner as one continuous note; the effect of this would be most noticeable in neo-Riemannian motions:
 
-![](progression2a.png) **-VS-** [[progression2b.png]]
+![](progression2a.png) **-VS-** ![](progression2b.png)
 
 Perhaps the relationships between consecutive notes cannot be *entirely* ignored.
